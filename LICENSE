@@ -1,0 +1,126 @@
+JC_ListApp — Educational Non-Commercial License
+================================================
+
+Copyright (c) 2026 Mauro Lentini
+
+All rights reserved.
+
+This software and its associated source code, assets, documentation and any
+accompanying files (collectively, the "Software") are made available solely
+for EDUCATIONAL and NON-COMMERCIAL purposes, under the terms and conditions
+set forth below. By downloading, copying, viewing, executing, modifying or
+otherwise using the Software, you ("the Licensee") agree to be bound by
+this license. If you do not agree, you must not use the Software.
+
+------------------------------------------------------------------------
+1. GRANT OF LICENSE
+------------------------------------------------------------------------
+Subject to the terms of this license, the copyright holder hereby grants
+the Licensee a worldwide, royalty-free, non-exclusive, non-transferable,
+revocable license to:
+
+   (a) view, study and analyze the Software for personal learning;
+   (b) reproduce the Software for personal, classroom or academic use;
+   (c) modify, adapt and create derivative works based on the Software,
+       provided such derivatives are themselves used only for educational
+       and non-commercial purposes and are distributed (if at all) under
+       the same terms as this license;
+   (d) share unmodified or modified copies of the Software for educational
+       purposes only, always preserving this license and attribution to
+       the original author.
+
+------------------------------------------------------------------------
+2. PROHIBITED USES
+------------------------------------------------------------------------
+The following are EXPRESSLY FORBIDDEN without prior, separate, written
+permission from the copyright holder:
+
+   (a) any commercial use, including but not limited to:
+        - selling, licensing or sublicensing the Software, in whole or in
+          part, in source or binary form;
+        - including the Software (or any substantial portion or derivative
+          thereof) in a paid product, paid service, paid course, paid
+          training, advertising-supported application, "freemium" product,
+          or any product/service that generates direct or indirect revenue;
+        - using the Software internally within a for-profit organization
+          for purposes other than purely educational research or training;
+        - using the Software, its name, branding or screenshots to promote
+          a commercial offering;
+   (b) removing, altering or obscuring the copyright notice, author
+       attribution, or this license from any copy or derivative work;
+   (c) sublicensing the Software under terms more permissive than those
+       contained herein;
+   (d) using the Software in any manner that violates applicable laws or
+       regulations.
+
+------------------------------------------------------------------------
+3. ATTRIBUTION
+------------------------------------------------------------------------
+All copies, substantial portions, and derivative works of the Software
+must retain:
+
+   - the original copyright notice;
+   - a clearly visible reference to this license file;
+   - clear identification of any modifications made to the original
+     Software.
+
+------------------------------------------------------------------------
+4. THIRD-PARTY COMPONENTS
+------------------------------------------------------------------------
+The Software depends on third-party libraries (including, without
+limitation, AndroidX, Jetpack Compose, Material Components and Glide).
+Such components are NOT covered by this license and remain governed by
+their respective licenses, which the Licensee is responsible for
+reviewing and complying with.
+
+Any third-party images, icons or media referenced or loaded at runtime
+(for example, images served from external URLs) are the property of
+their respective owners and are NOT licensed under this license.
+
+------------------------------------------------------------------------
+5. NO WARRANTY
+------------------------------------------------------------------------
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, OR
+ACCURACY. THE LICENSEE ASSUMES ALL RISK ARISING OUT OF THE USE OR
+PERFORMANCE OF THE SOFTWARE.
+
+------------------------------------------------------------------------
+6. LIMITATION OF LIABILITY
+------------------------------------------------------------------------
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES
+OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE, INCLUDING ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY OR CONSEQUENTIAL DAMAGES.
+
+------------------------------------------------------------------------
+7. TERMINATION
+------------------------------------------------------------------------
+This license and the rights granted hereunder will terminate
+automatically, without notice, if the Licensee fails to comply with any
+of its terms. Upon termination, the Licensee must cease all use of the
+Software and destroy all copies in their possession.
+
+------------------------------------------------------------------------
+8. COMMERCIAL LICENSING
+------------------------------------------------------------------------
+If you wish to use the Software for any commercial purpose, you must
+obtain a separate written commercial license from the copyright holder.
+Requests for commercial licensing should be directed to the author.
+
+------------------------------------------------------------------------
+9. GOVERNING LAW
+------------------------------------------------------------------------
+This license shall be interpreted in accordance with general principles
+of international copyright law, without reference to any particular
+jurisdiction's conflict-of-law rules.
+
+------------------------------------------------------------------------
+
+SUMMARY (non-binding):
+   - You CAN: learn, study, modify and share for educational purposes.
+   - You CANNOT: sell it, bundle it into commercial products, or remove
+     attribution.
+   - Want to use it commercially? Contact the author first.
